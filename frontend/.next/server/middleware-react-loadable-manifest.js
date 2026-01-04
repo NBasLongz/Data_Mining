@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST="{\"components/BackgroundParticles.tsx -> @tsparticles/react\":{\"id\":\"components/BackgroundParticles.tsx -> @tsparticles/react\",\"files\":[]}}"
